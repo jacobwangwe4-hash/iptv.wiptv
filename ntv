@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="NTV.Uganda" tvg-name="NTV Uganda" tvg-country="UG" tvg-language="English" tvg-logo="https://ntv.co.ug/logo.png",NTV Uganda
+https://ams-2629.antmedia.cloud/LiveApp/streams/abul2026_adaptive.m3u8
